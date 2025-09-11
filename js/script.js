@@ -45,3 +45,20 @@ readBtns.forEach(btn=>{
     }
   });
 });
+
+// Toggle menu titik tiga
+const menuToggle = document.querySelector(".menu-toggle i");
+const navMenu = document.querySelector("nav ul");
+
+menuToggle.parentElement.addEventListener("click", () => {
+  navMenu.classList.toggle("show");
+  // ganti ikon titik tiga ↔ X
+  if (navMenu.classList.contains("show")) {
+    menuToggle.classList.remove("fa-ellipsis-h");
+    menuToggle.classList.add("fa-times");
+  } else {
+    menuToggle.classList.remove("fa-times");
+    menuToggle.classList.add("fa-ellipsis-h");
+  }
+});
+

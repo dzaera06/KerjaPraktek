@@ -16,7 +16,7 @@
 <!-- Header -->
 <header>
 <nav>
-  <div class="logo"><img src="images/logo.png" alt="Exindo Logo" height="40"></div>
+  <div class="logo"><img src="images/logo.png" alt="Exindo Logo" height="60"></div>
   <ul>
     <li><a href="#home" class="active">Home</a></li>
     <li><a href="#about">About</a></li>
@@ -27,25 +27,27 @@
     <li><a href="#contact">Contact Us</a></li>
   </ul>
   <button id="mode-toggle">🌙</button>
+<button class="menu-toggle"><i class="fas fa-ellipsis-h"></i></button>
 </nav>
 </header>
 
 <!-- Hero -->
 <section id="home" class="hero">
-  <img src="images/hero.png" class="hero-img floating" alt="Hero Image">
+  <div class="hero-text">
   <h1>PT Exindo Information Technology</h1>
   <p>IT Consultancy & Software Development since 1996</p>
   <a href="#contact" class="btn">Get in Touch</a>
+  </div>
 </section>
 
 <!-- About -->
 <section id="about" class="side-section reverse">
-  <img src="images/about.png" class="floating" alt="About Image">
+  <img src="images/bg.jpg" class="floating" alt="About Image">
   <div class="side-text">
     <h2>About Us</h2>
-    <p>PT Exindo IT provides innovative IT solutions including system integration, custom software, and healthcare digital platforms.</p>
+    <p>PT Exindo IT provides innovative IT solutions including system integration, custom software, and healthcare digital platforms.  Our focus is delivering scalable, secure, and user-friendly solutions tailored to clients’ needs across Indonesia and Southeast Asia.</p>
     <span class="more-text">
-      Our focus is delivering scalable, secure, and user-friendly solutions tailored to clients’ needs across Indonesia and Southeast Asia.
+     With years of experience, we combine deep industry knowledge with the latest technologies to help organizations transform challenges into effective, future-ready solutions. We work closely with hospitals, businesses, and government institutions to ensure they stay ahead in an increasingly digital world, while continuously innovating to meet evolving demands.
     </span>
     <button class="read-more-btn">Read More</button>
   </div>
@@ -53,7 +55,7 @@
 
 <!-- History -->
 <section id="history" class="side-section">
-    <img src="images/history.png" class="floating" alt="History">
+    <img src="images/about.jpg" class="floating" alt="History">
     <div class="side-text">
       <h2>Our History</h2>
       <p>
@@ -62,27 +64,29 @@
         We partner with hospitals, businesses, and governmental institutions across Indonesia, 
         delivering secure, scalable, and user-friendly systems while continuously innovating.
       </p>
+      <span class="more-text">
+        With over two decades of experience, PT Exindo IT has grown into a trusted provider of digital solutions, combining deep industry expertise with the latest technology. Our team focuses on creating solutions that improve efficiency, drive innovation, and empower organizations to achieve their goals in the digital era.
+      </span>
+      <button class="read-more-btn">Read More</button>
     </div>
   </section>
   
-  
-
 <!-- Services -->
 <section id="services">
   <h2>Our Services</h2>
   <div class="service-list">
     <div class="service floating">
-      <img src="images/service1.png" alt="IT Consulting">
+      <img src="images/it-service.png" alt="IT Consulting">
       <h3>IT Consulting</h3>
       <p>Digital strategy consulting for enterprises and institutions.</p>
     </div>
     <div class="service floating">
-      <img src="images/service2.png" alt="Custom Software">
+      <img src="images/services2.png" alt="Custom Software">
       <h3>Custom Software</h3>
       <p>Web, mobile, desktop applications tailored to business needs.</p>
     </div>
     <div class="service floating">
-      <img src="images/service3.png" alt="Healthcare System">
+      <img src="images/services3.png" alt="Healthcare System">
       <h3>Healthcare System</h3>
       <p>Medical systems, telemedicine, and hospital digital solutions.</p>
     </div>
@@ -94,29 +98,65 @@
     <h2>Our Projects</h2>
     <div class="project-list">
       <div class="project">
-        <img src="images/project1.png" alt="Hospital Management System">
+        <img src="images/hospital.png" alt="Hospital Management System">
         <p>Hospital Management System</p>
       </div>
       <div class="project">
-        <img src="images/project2.png" alt="Enterprise Cloud Platform">
+        <img src="images/cloud-computing.png" alt="Enterprise Cloud Platform">
         <p>Enterprise Cloud Platform</p>
       </div>
       <div class="project">
-        <img src="images/project3.png" alt="Telemedicine App">
+        <img src="images/medical-app.png" alt="Telemedicine App">
         <p>Telemedicine App</p>
       </div>
     </div>
   </section>
   
+<!-- Products -->
+<section id="products">
+  <h2>Our Products</h2>
+  <div class="product-list">
+    <div class="product">
+      <i class="fas fa-hospital"></i>
+      <h3>IHIS</h3>
+      <p>An all-in-one hospital information system for smooth digital management.</p>
+    </div>
+    <div class="product">
+      <i class="fas fa-landmark"></i>
+      <h3>e-Parliament</h3>
+      <p>A digital platform that supports efficient administration and transparency in parliament.</p>
+    </div>
+    <div class="product">
+      <i class="fas fa-laptop-medical"></i>
+      <h3>Cyberhospital</h3>
+      <p>A modern telemedicine solution integrated seamlessly with hospital systems.</p>
+    </div>
+  </div>
+</section>
 
 <!-- Clients -->
 <section id="clients">
   <h2>Our Clients</h2>
   <div class="client-list">
-    <img src="images/client1.png" alt="Client 1">
-    <img src="images/client2.png" alt="Client 2">
-    <img src="images/client3.png" alt="Client 3">
-    <img src="images/client4.png" alt="Client 4">
+    <p class="client-desc">
+      Our clients include leading government institutions and organizations that trust us to deliver secure and innovative IT solutions.
+    </p>
+    <div class="client">
+      <img src="images/kemenkes.png" alt="Kementerian Kesehatan RI">
+      <p>Kementerian Kesehatan Republik Indonesia</p>
+    </div>
+    <div class="client">
+      <img src="images/komdigi.png" alt="Kementerian Komunikasi & Digital RI">
+      <p>Kementerian Komunikasi dan Digital RI</p>
+    </div>
+    <div class="client">
+      <img src="images/kemenprin.png" alt="Kementerian Perindustrian RI">
+      <p>Kementerian Perindustrian Republik Indonesia</p>
+    </div>
+    <div class="client">
+      <img src="images/brin.png" alt="Badan Riset dan Inovasi Nasional">
+      <p>Badan Riset dan Inovasi Nasional</p>
+    </div>
   </div>
 </section>
 
@@ -129,6 +169,18 @@
     <textarea placeholder="Message"></textarea>
     <button type="submit">Send</button>
   </form>
+  <div class="map">
+    <div class="map">
+  <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3952.8603993878296!2d110.3576025741209!3d-7.804599977477812!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a578c53194fdf%3A0xf56290e4ad20b698!2sP.T.%20Exindo%20Information%20Technology!5e0!3m2!1sen!2sid!4v1757575617621!5m2!1sen!2sid" 
+    width="100%" 
+    height="400" 
+    style="border:0;" 
+    allowfullscreen="" 
+    loading="lazy" 
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</div>
 </section>
 
 <!-- Footer -->
